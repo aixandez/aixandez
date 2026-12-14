@@ -43,12 +43,9 @@
 
 ---
 
-<h2 align="center">📈 Contribution Activity</h2>
+📈 Contribution Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aixandez&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Contribution Graph"/>
-</p>
-
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aixandez&theme=tokyo-night&hide_border=true" width="100%"/>
 ---
 
 ## 🤝 Let's Connect!
