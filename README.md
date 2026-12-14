@@ -1,4 +1,4 @@
-# Hi there! I'm Aixa 👋
+# Hi there! I'm Aixa <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
 
 ### IT Student | Aspiring Software Developer
 
