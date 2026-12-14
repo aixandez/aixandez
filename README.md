@@ -46,7 +46,7 @@
 ## 📈 Contribution Activity
 
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aixandez&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Activity"/>
+![contributions](https://contribkit.app/user/aixandez.svg?palette=sunset)
 
 
 ---
