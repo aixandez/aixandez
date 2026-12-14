@@ -2,10 +2,6 @@
 
 ### IT Student | Aspiring Software Developer
 
-I'm an IT student passionate about software development and technology. I'm currently pursuing my degree in Web Technologies at Universidad Nacional del Oeste (UNO).
-
-I'm always looking to learn new technologies, improve my skills, and take on new challenges in the IT industry.
-
 - 🎓 Studying Web Technologies at UNO.
 - 💻 Currently learning Full Stack Development & Artificial Intelligence at Fundación Pescar.
 - 🚀 Interested in Software Development, Web Development and AI Integration.
@@ -35,15 +31,6 @@ I'm always looking to learn new technologies, improve my skills, and take on new
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
----
-
-## 📂 Featured Projects
-
-Here are some of the projects and exercises I've been working on:
-
-- [🐍 Python Exercises](https://github.com/aixandez/ejerciciosPython) – Programming exercises and practice using Python.
-- [🌐 Web Programming 2](https://github.com/aixandez/ejercicios_pweb_2) – Web development exercises and projects.
-- [⚙️ Language Workshop](https://github.com/aixandez/ejercicios_taller_de_lenguajes) – Programming language and compiler-related exercises.
 
 ---
 
